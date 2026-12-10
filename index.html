@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d12">
+  <title>VELOCITY — Move Different</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">V</span> VELOCITY<span class="brand-dot">.</span></a>
+    <nav id="nav">
+      <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our edge</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn search-btn" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartBtn">BAG <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> BUILT FOR THE NEXT PLAY</div>
+        <h1>MOVE<br><em>DIFFERENT.</em></h1>
+        <p class="hero-text">Gear that keeps up with your ambition. Meet the next generation of performance essentials.</p>
+        <div class="hero-buttons">
+          <a class="button button-lime" href="#shop">SHOP THE DROP <span>↗</span></a>
+          <a class="text-link" href="#story">DISCOVER OUR EDGE <span>→</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01<span>/</span>04</strong><small>THE PERFORMANCE EDIT</small></div>
+          <div class="scroll-note"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div id="ball-stage" aria-label="Interactive 3D football"></div>
+        <div class="visual-tag tag-top"><span>01</span> MATCH READY / 2026</div>
+        <div class="visual-tag tag-bottom">ENGINEERED FOR IMPACT <b>✳</b></div>
+        <div class="vertical-word">VELOCITY PERFORMANCE LAB</div>
+      </div>
+      <div class="hero-index">01 — PERFORMANCE</div>
+    </section>
+
+    <section class="ticker" aria-label="Brand promise">
+      <div class="ticker-track"><span>PLAY HARDER</span><b>✳</b><span>GO FURTHER</span><b>✳</b><span>STAY UNSTOPPABLE</span><b>✳</b><span>PLAY HARDER</span><b>✳</b><span>GO FURTHER</span><b>✳</b></div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="section-head">
+        <div><div class="eyebrow">THE EQUIPMENT ROOM</div><h2>FRESH <em>OFF THE LINE.</em></h2></div>
+        <a class="text-link" href="#collections">VIEW ALL GEAR <span>↗</span></a>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">ALL GEAR <span>04</span></button>
+        <button class="filter" data-filter="football">FOOTBALL</button>
+        <button class="filter" data-filter="training">TRAINING</button>
+        <button class="filter" data-filter="accessories">ACCESSORIES</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="football">
+          <div class="product-art art-ball"><span class="product-label">BEST SELLER</span><div class="mini-ball"></div><span class="art-number">01</span></div>
+          <div class="product-info"><div><h3>APEX MATCH BALL</h3><p>Precision • Match grade</p></div><strong>₦48,500</strong></div>
+          <button class="add-btn" data-name="APEX MATCH BALL" data-price="48500">ADD TO BAG <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="training">
+          <div class="product-art art-shoe"><span class="product-label">NEW DROP</span><div class="shoe-shape">V</div><span class="art-number">02</span></div>
+          <div class="product-info"><div><h3>SPRINT PRO TRAINER</h3><p>Lightweight • Grip sole</p></div><strong>₦76,000</strong></div>
+          <button class="add-btn" data-name="SPRINT PRO TRAINER" data-price="76000">ADD TO BAG <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="accessories">
+          <div class="product-art art-glove"><span class="product-label">PRO SERIES</span><div class="glove-shape">✳</div><span class="art-number">03</span></div>
+          <div class="product-info"><div><h3>GRIP X GLOVES</h3><p>Enhanced grip • Secure fit</p></div><strong>₦32,000</strong></div>
+          <button class="add-btn" data-name="GRIP X GLOVES" data-price="32000">ADD TO BAG <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="training">
+          <div class="product-art art-bottle"><span class="product-label">DAILY ESSENTIAL</span><div class="bottle-shape"><span>V</span></div><span class="art-number">04</span></div>
+          <div class="product-info"><div><h3>FLOW HYDRATION</h3><p>Insulated • 750ml</p></div><strong>₦18,500</strong></div>
+          <button class="add-btn" data-name="FLOW HYDRATION" data-price="18500">ADD TO BAG <span>+</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature" id="collections">
+      <div class="feature-image">
+        <div class="feature-ring"></div><div class="feature-sphere"></div>
+        <div class="feature-stamp">V<br><small>LAB / 026</small></div>
+      </div>
+      <div class="feature-copy">
+        <div class="eyebrow">THE VELOCITY STANDARD</div>
+        <h2>MADE TO<br>OUTLAST <em>LIMITS.</em></h2>
+        <p>Every detail has a job. From grip to fit to feel, our kit is designed to help you focus on the only thing that matters: your next move.</p>
+        <a class="button button-outline" href="#shop">EXPLORE THE COLLECTION <span>↗</span></a>
+        <div class="feature-stats"><div><strong>01</strong><small>PERFORMANCE FIRST</small></div><div><strong>02</strong><small>BUILT TO MOVE</small></div><div><strong>03</strong><small>NO HALF MEASURES</small></div></div>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad" id="story">
+      <div class="eyebrow">NOT JUST EQUIPMENT. AN EDGE.</div>
+      <h2>YOUR GAME.<br><em>YOUR RULES.</em></h2>
+      <p>Show up ready. Put in the work. Let your performance do the talking.</p>
+      <a class="button button-lime" href="#shop">FIND YOUR EDGE <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">V</span> VELOCITY<span class="brand-dot">.</span></a><span>© 2026 VELOCITY PERFORMANCE. BUILT TO MOVE.</span><a href="#">BACK TO TOP ↑</a></footer>
+  <div class="toast" id="toast">Added to your bag</div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
